@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics Learning Questionnaire / 数学学习问卷</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="//code.bdstatic.com/npm/leancloud-storage@4.12.0/dist/av-min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mathematics Learning Questionnaire</h1>
+            <h2 class="zh">数学学习问卷</h2>
+            <div class="lang-switch">
+                <button id="btn-en" class="active">English</button>
+                <button id="btn-zh">中文</button>
+            </div>
+        </header>
+
+        <form id="questionnaireForm">
+            <div class="form-group">
+                <label>
+                    <span class="en">Name</span>
+                    <span class="zh">姓名</span>
+                </label>
+                <input type="text" name="username" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; font-family: inherit;">
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="en">1. I know what I need to learn. If I don't know, I will...</span>
+                    <span class="zh">1. 我知道我需要学什么。如果我不知道，我会……</span>
+                </label>
+                <textarea name="q1" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="en">2. What will you do if you don't understand a math problem or concepts?</span>
+                    <span class="zh">2. 如果你不理解某个数学问题或概念，你会怎么做？</span>
+                </label>
+                <textarea name="q2" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="en">3. How do you know you have mastered the math concepts?</span>
+                    <span class="zh">3. 你如何知道自己已经掌握了数学概念？</span>
+                </label>
+                <textarea name="q3" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="en">4. The reason I want to learn mathematics is because...</span>
+                    <span class="zh">4. 我想学数学的原因是……</span>
+                </label>
+                <textarea name="q4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="en">5. I prefer the traditional method or learning with AI, classmates and teachers.</span>
+                    <span class="zh">5. 我更喜欢传统学习方法，还是结合AI、同学和老师的学习方式？</span>
+                </label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="q5" value="Traditional" required>
+                        <span class="en">Traditional Method</span>
+                        <span class="zh">传统方法</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="AI_Classmates_Teachers">
+                        <span class="en">With AI, Classmates & Teachers</span>
+                        <span class="zh">结合AI、同学和老师</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="en">6. I can improve my math learning by...</span>
+                    <span class="zh">6. 我可以通过……来提高我的数学学习</span>
+                </label>
+                <textarea name="q6" required></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">
+                    <span class="en">Submit</span>
+                    <span class="zh">提交</span>
+                </button>
+                <div id="status" class="status" aria-live="polite"></div>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
